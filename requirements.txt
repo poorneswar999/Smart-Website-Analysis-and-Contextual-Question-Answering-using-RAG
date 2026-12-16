@@ -1,0 +1,20 @@
+streamlit
+python-dotenv
+langchain #help to connect the chromaDB and LLM
+langchain-community # help to chat with the LLM
+langchain-text-splitters # helps in chunking of data
+langchain-chroma # help to connect langchain with chromaDB
+langchain-huggingface # to import embedding model
+langchain-groq 
+chromadb # our database
+unstructured # help to handle the website unstructured data
+sentence-transformers # to access particular embedding model
+torch
+transformers
+requests # will help to access the data from web page
+beautifulsoup4 # to acess data from webisite
+tiktoken # help to count number of tokens in a chunk
+lxml # to parse/acess the webiste data
+pydantic # used for the data validation
+
+# pip install -r requirements.txt
